@@ -1,0 +1,15 @@
+# Keep the host's installed deps and build output OUT of the Docker build context.
+# The image runs `npm ci` against the musl (alpine) base; copying a host
+# node_modules built for glibc would overwrite it with incompatible native
+# binaries (esbuild/rollup) and break `vite build`.
+node_modules
+dist
+.git
+.gitignore
+*.local
+.env
+.env.*
+npm-debug.log*
+.DS_Store
+Dockerfile*
+.dockerignore

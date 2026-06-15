@@ -1,0 +1,19 @@
+# Secrets & local environment — NEVER commit
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / frontend build output
+node_modules/
+dist/
+
+# Runtime data (created by install.sh)
+data/
+
+# OS
+.DS_Store
