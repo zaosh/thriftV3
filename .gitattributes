@@ -1,0 +1,13 @@
+# Line-ending policy for cross-platform (Linux dev + Windows client) checkouts.
+# Everything is LF in the repo AND on checkout, so Linux containers read the
+# bind-mounted configs/scripts (nginx.conf, init.sql, *.sh, *.py) correctly even
+# when the repo is cloned on Windows. The Windows launchers check out as CRLF.
+* text=auto eol=lf
+
+*.bat   text eol=crlf
+*.ps1   text eol=crlf
+
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.ico   binary
